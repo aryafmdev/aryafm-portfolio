@@ -2,6 +2,7 @@
 
 import Navbar from '@/app/home/partials/navbar';
 
+import AboutMe from './home/partials/about-me';
 import ContactForm from './home/partials/contact-form';
 import FAQ from './home/partials/faq';
 import Footer from './home/partials/footer';
@@ -12,7 +13,7 @@ import ScrollUp from './home/partials/scroll-up';
 import Services from './home/partials/services';
 import ServicesProcess from './home/partials/services-process';
 import Testimonials from './home/partials/testimonials';
-import TrustedBy from './home/partials/trusted-by';
+import TrustedBy from './home/partials/trusted-services';
 import UseCaseTabs from './home/partials/usecase-tabs';
 
 const Home = () => {
@@ -21,9 +22,10 @@ const Home = () => {
       <Navbar />
       <Hero />
       <TrustedBy />
+      <AboutMe />
+      <Services />
       <ImpactStatistics />
       <ServicesProcess />
-      <Services />
       <UseCaseTabs />
       <Projects />
       <Testimonials />

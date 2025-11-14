@@ -9,15 +9,11 @@ const Footer = () => {
     <footer className='border-t border-neutral-800'>
       <div className='custom-container flex flex-col justify-between gap-6 py-10 md:flex-row md:items-center'>
         <div>
-          <Image
-            src='/images/logo.svg'
-            alt='logo'
-            width={158}
-            height={56}
-            className='max-md:h-8 max-md:w-35.25'
-          />
+          <span className='text-xl font-bold tracking-tight text-white max-md:text-lg'>
+          AryaFM
+        </span>
           <p className='text-xs-regular md:text-sm-regular mt-6 text-neutral-400'>
-            Another masterpiece by Edwin, trained at WebProgrammingHack bootcamp
+            Adjusted by AryaFM at WPH bootcamp.
           </p>
         </div>
         <div className='flex-start gap-4'>

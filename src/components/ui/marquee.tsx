@@ -23,7 +23,7 @@ export const Marquee: React.FC<MarqueeProps> = ({
   return (
     <div
       className={cn(
-        'group flex [gap:var(--gap)] overflow-hidden p-2 [--duration:40s] [--gap:3rem]',
+        'group flex [gap:var(--gap)] overflow-hidden [--duration:40s] [--gap:1rem]',
         className
       )}
       {...props}

@@ -1,67 +1,54 @@
-import { Icon } from '@iconify/react';
+'use client';
+
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
 
 import { Button } from '@/components/ui/button';
-import FeatureCard from '@/components/ui/feature-card';
-import SkewMotion from '@/components/ui/skew-motion';
 
 const Hero = () => {
   return (
     <section
-      className='custom-container flex flex-wrap items-center gap-7 overflow-hidden pt-28 md:gap-10 md:pt-36.75'
-      id='hero'
+      className="relative overflow-hidden bg-neutral-950 text-white"
+      id="hero"
     >
-      <div className='flex-[5.3] basis-80'>
-        <h1 className='display-lg-bold md:display-2xl-bold text-neutral-25'>
-          Your Trusted IT{' '}
-          <span className='text-primary-300'>Partner for Digital Success</span>
-        </h1>
-        <p className='text-sm-regular md:text-md-regular mt-3 text-neutral-400'>
-          We craft custom IT solutions that align with your goals, ensuring
-          efficiency, security, and innovation
-        </p>
-        <Button asChild className='mt-6 w-full md:mt-12 md:w-fit'>
-          <Link href='#'>Get Started</Link>
-        </Button>
-      </div>
+      {/* 🔹 Background Layer 1: Grid */}
+      <div className="absolute inset-0 z-0 bg-[url('/images/bg-grid.png')] bg-cover bg-center opacity-15 pointer-events-none" />
 
-      <div
-        className='relative flex-[4.7] basis-80'
-        style={{ height: 'clamp(21.25rem, 52.73vw, 39.81rem)' }}
-      >
-        <SkewMotion asChild>
-          <Image
-            src='/images/hero-image.png'
-            fill
-            alt='hero-image'
-            className='object-contain'
-          />
-        </SkewMotion>
-        <FeatureCard
-          icon={<Icon icon='mingcute:flash-fill' />}
-          title='Elite Solutions'
-          description='Cutting-edge tech, flawless execution'
-          animationDelay={0.2}
-          className='absolute top-[10%] right-1/2 -translate-x-[6.25%]'
-        />
-        <FeatureCard
-          icon={<Icon icon='ri:brain-fill' />}
-          title='Smart Tech'
-          description='Innovation that drives real growth.'
-          animationDelay={0.2}
-          className='absolute top-[43%] left-1/2 translate-x-[37.5%]'
-        />
-        <FeatureCard
-          icon={<Icon icon='bi:bar-chart-fill' />}
-          title='Real Impact'
-          description='We turn ideas into measurable success'
-          animationDelay={0.2}
-          className='absolute top-[49%] right-1/2 -translate-x-[48%]'
-        />
+      {/* 🔹 Background Layer 2: Hero Brush */}
+      <div className="absolute top-0 left-0 right-0 h-[clamp(20rem,50vw,32rem)] z-0 bg-[url('/images/bg-hero.png')] bg-no-repeat bg-top bg-cover opacity-30 pointer-events-none" />
 
-        <div className='from-base-background absolute inset-x-0 bottom-0 h-[20%] bg-gradient-to-t to-transparent' />
+      {/* 🔹 Main Content */}
+      <div className="custom-container relative z-10 py-12 md:py-24">
+        <div className="flex flex-col-reverse items-center gap-10 md:grid md:grid-cols-2 md:items-start md:gap-16">
+          {/* 🔸 Kiri: Teks + CTA */}
+          <div className="text-center md:text-left md:self-center space-y-6">
+            <span className="text-sm-regular md:text-md-regular text-neutral-400 block">
+              Hi. I am Arya Fajar Maulana.
+            </span>
+            <h1 className="display-2xl-bold md:text-6xl-bold text-neutral-25">
+              FRONT<span className="font-charm font-normal">END</span> DEVELOPER
+            </h1>
+            <p className="text-sm md:text-md-regular text-neutral-400 mx-auto md:mx-0">
+              Passionate about frontend development, I focus on crafting digital products that are visually polished, performance-optimized, and deliver a consistent experience across all platforms.
+            </p>
+            <Button asChild className="mt-6 w-full md:mt-8 md:w-fit">
+              <Link href="#">✉ Hire Me</Link>
+            </Button>
+          </div>
+
+          {/* 🔸 Kanan: Foto Badge */}
+          <div className="relative flex justify-center md:justify-center">
+            <Image
+              src="/images/hero-image.png"
+              alt="Arya Fajar Maulana"
+              width={400}
+              height={500}
+              className="object-contain rounded-xl shadow-lg w-full h-full"
+              priority
+            />
+          </div>
+        </div>
       </div>
     </section>
   );

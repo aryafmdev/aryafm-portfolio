@@ -25,7 +25,8 @@ const SkewMotion: React.FC<SkewMotionProps> = ({
 
   return (
     <Comp
-      animate={{ skewX: -7 }}
+      initial={{ skewX: 7, opacity: 0, y: 20 }}
+      animate={{ skewX: 0, opacity: 1, y: 0 }}
       transition={{ duration, delay }}
       {...motionProps}
     >

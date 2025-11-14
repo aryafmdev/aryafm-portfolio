@@ -10,7 +10,7 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          'bg-primary-300 text-sm-medium text-neutral-25 rounded-full hover:shadow-[0_0_17px_rgba(0,147,221,0.6)]',
+          'bg-primary-300 text-sm-medium text-neutral-25 rou hover:shadow-[0_0_17px_rgba(0,147,221,0.6)]',
         outline:
           'border border-neutral-800 rounded-full hover:border-neutral-700',
       },
